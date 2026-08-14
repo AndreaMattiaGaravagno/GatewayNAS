@@ -19,13 +19,13 @@ An automatic method for the design of Neural Networks (NNs) at the edge, enablin
 
 If you find the project useful, please consider citing our work:
 
-@article{garavagno2025searching,
-  title={Searching neural architectures for sensor nodes on iot gateways},
-  author={Garavagno, Andrea Mattia and Ragusa, Edoardo and Frisoli, Antonio and Gastaldo, Paolo},
-  journal={IEEE Internet of Things Journal},
-  volume={12},
-  number={21},
-  pages={44492--44501},
-  year={2025},
-  publisher={IEEE}
-}
+    @article{garavagno2025searching,
+        title={Searching neural architectures for sensor nodes on iot gateways},
+        author={Garavagno, Andrea Mattia and Ragusa, Edoardo and Frisoli, Antonio and Gastaldo, Paolo},
+        journal={IEEE Internet of Things Journal},
+        volume={12},
+        number={21},
+        pages={44492--44501},
+        year={2025},
+        publisher={IEEE}
+    }
