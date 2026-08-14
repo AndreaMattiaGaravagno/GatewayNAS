@@ -13,7 +13,7 @@ An automatic method for the design of Neural Networks (NNs) at the edge, enablin
   * see https://wiki.debian.org/Multiarch/HOWTO
 * Install libstdc++6 for amd64
 * I also recommend the usage of [zram](https://wiki.debian.org/ZRam)
-* When the search procedure is running it is better to disable unattended-upgrades and other services that could waste precious resources (e.g., multipathd or ModemManager if not needed)
+* Run it offline, to avoid unattended upgrades or other interference
 
 # Citation
 
